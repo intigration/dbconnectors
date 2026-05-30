@@ -1,0 +1,7 @@
+Flask>=2.0
+SQLAlchemy>=1.4
+PyMySQL>=1.0
+pyodbc>=4.0
+python-dotenv>=1.0
+# Optional (Windows COM / ADODB resultset export)
+pywin32>=302; platform_system == 'Windows'
